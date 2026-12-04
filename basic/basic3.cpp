@@ -13,9 +13,13 @@ int main()
 
     string name;
 
-    cout<<"Enter name :";
-    // cin>>name;
-    getline(cin,name);
+    // cout<<"Enter name :";
+    // // cin>>name;
+    // getline(cin,name);
 
+    // cout<<"name = "<<name;
+    cout<<"Enter name :";
+    getline(cin,name);
     cout<<"name = "<<name;
+    return 0;
 }
