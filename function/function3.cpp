@@ -16,6 +16,9 @@ bool isPrime(int n)
 
 int main()
 {
+
+    // int num;
+    // cin>>num;
     bool ans = isPrime(9);
     // string xyz = ans ? "prime" : "not prime";
     // cout<<xyz<<endl;
