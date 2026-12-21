@@ -1,0 +1,13 @@
+OOPS : OBJECT oriented programming system
+
+class : it is a user defined data type which contains data members and member functions
+
+object : it is an instance of a class
+
+data members : variables declared inside a class
+
+member functions : functions declared inside a class
+
+access specifiers : public , private , protected
+
+constructor : it is a special member function which is called automatically when an object is created
