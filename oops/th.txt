@@ -10,4 +10,9 @@ member functions : functions declared inside a class
 
 access specifiers : public , private , protected
 
-constructor : it is a special member function which is called automatically when an object is created
+
+OOPS 4 pillar:
+1. encapsulation : binding of data and functions into a single unit
+2. inheritance : reusability of code
+3. polymorphism : many forms
+4. abstraction : hiding the complexity and showing only the essential features

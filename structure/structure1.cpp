@@ -3,12 +3,12 @@ using namespace std;
 
 struct Student{
     int id;
-    string name;
+    string name; // variable , attribute , data member
     int age;
 
     void demo()
     {
-        cout<<"how are you?";
+        cout<<"how are you?"; // member function
     }
 };
 
